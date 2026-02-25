@@ -85,9 +85,8 @@ npm run deploy
 2. Navigate to the block where you want to show the webview
 3. Add a **"Add a webview"** action (block-level action)
 4. Configure the webview:
-   - **URL**: `https://your-worker.workers.dev/pull?userId={{user.id}}&conversationId={{conversation.id}}`
-   - **Height**: Choose appropriate size (e.g., "tall" or "full")
-   - The `{{user.id}}` and `{{conversation.id}}` variables will be replaced with actual values at runtime
+   - **URL**: `https://your-worker.workers.dev/pull`
+   - Check the 'Include `{{user.id}}` and `{{conversation.id}}`' checkbox
 5. The webview will be sent as a message in the conversation when this block is reached
 
 **Important**: Use the template variables `{{user.id}}` and `{{conversation.id}}` for security validation. Common variables include:
