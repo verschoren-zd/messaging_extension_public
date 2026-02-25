@@ -1,0 +1,13 @@
+name = "zendesk-messaging-extension"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# To set these secrets, run:
+# wrangler secret put SMOOCH_APP_ID
+# wrangler secret put SMOOCH_KEY_ID
+# wrangler secret put SMOOCH_SECRET
+
+# For local development, create a .dev.vars file with:
+# SMOOCH_APP_ID=your_app_id
+# SMOOCH_KEY_ID=your_key_id
+# SMOOCH_SECRET=your_secret
